@@ -1,5 +1,5 @@
 # What is **RemoveUnusedCode**?
-**RemoveUnusedCode** is a Visual Studio 2017 extension package written in C#. 
+**RemoveUnusedCode** is a **Visual Studio 2017** extension package written in C#. 
 
 ## Overview
 I like to solve C++ programming Olympiad problems like from [USACO](http://usaco.org), [LeetCode](https://leetcode.com), [TopCoder](https://www.topcoder.com). The most common approaches to solve such problems is either to write solution from scratch or to use a lot of code snippets to speed up implementation and debugging/testing as a part of source file or standalone file. Using rich template is very handy to make your solution work. It's quite common for judge system to have restrictions on code length or you simply cannot tolerate a mess in a publishing code.
